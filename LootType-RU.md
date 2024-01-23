@@ -7,13 +7,13 @@
 ```	
 type: {
 entities: [
-     {
-	entity: "minecraft:cow"
-     }
-     {
-	entity: "minecraft:sheep"
-     }
-]
-type: "ENTITY"
+        {
+	   entity: "minecraft:cow"
+        }
+        {
+	   entity: "minecraft:sheep"
+        }
+     ]
+     type: "ENTITY"
 }
 ```
