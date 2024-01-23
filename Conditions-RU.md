@@ -37,6 +37,32 @@ function - Используют функциональные условия. (И
 ## Or (Side only Function)
 Условие `или`. Условие будет верно только в том случает когда одно из содержащий условий будет выполнено.
 
+```javascript
+side: "function"
+type: "Or"
+conditions: [ ]
+```
+
+| Параметр | Описание |
+|----------|----------|
+| type     | Тип условия   |
+| side     | Сторона к которой применяется условие. |
+| conditions| Список условий   |
+
+## Not (Side only Function)
+Условие `нет`. Условие будет верное если содержащие условие будет не верно.
+
+```javascript
+{
+    side: "function"
+    type: "Not"
+    conditions: {
+        side: "entity"
+        type: "EntityInFire"
+    }
+}
+```
+
 ## Achievement (Side only Player)
 Условие если у игрока будет достижение.
 
