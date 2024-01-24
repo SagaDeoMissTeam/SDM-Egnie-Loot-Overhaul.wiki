@@ -1,4 +1,116 @@
-Initially, what you will need if you are creating an **SNBT** file. This is the Type.
+Initially, what you will need if you create a **SNBT** file. This is the Type.
 It depends on what the loot modification will be applied to.
+## ENTITY
 
-## 
+You can put a list of all the creatures to which the loot modification will be applied in it
+```javascript
+type: {
+     entities: [
+        {
+	   entity: "minecraft:cow"
+        }
+     ]
+     type: "ENTITY"
+}
+```
+
+```javascript
+type: {
+     entities: [
+        {
+	   entity: "minecraft:cow"
+        }
+        {
+	   entity: "minecraft:sheep"
+        }
+     ]
+     type: "ENTITY"
+}
+```
+
+## BLOCK
+
+You can put a list of all the blocks to which the loot modification will be applied in it
+```javascript
+type: {
+    blocks: [
+        {
+            block: "minecraft:dirt"
+        }
+    ]
+    type: "BLOCK"
+}
+```
+
+```javascript
+type: {
+    blocks: [
+        {
+            block: "minecraft:dirt"
+        }
+        {
+            block: "minecraft:stone"
+        }
+    ]
+    type: "BLOCK"
+}
+```
+
+## CHEST
+
+You can put a list of all loot tables related to loot generation in chests in it and a loot modification will be applied to them
+
+[Loot Tables Minecraft](https://minecraft.fandom.com/wiki/Loot_table)
+```javascript
+type: {
+    lootTables: [
+        {
+            table: "minecraft:chest/dungeon"
+        }
+    ]
+    type: "CHEST"
+}
+```
+
+```javascript
+type: {
+    lootTables: [
+        {
+            table: "minecraft:chest/dungeon"
+        }
+        {
+            table: "minecraft:chest/dungeon2"
+        }
+    ]
+    type: "CHEST"
+}
+```
+
+## FISHING
+You can put a list of all loot tables related to fishing in it and a loot modification will be applied to 
+
+[Loot Tables Minecraft](https://minecraft.fandom.com/wiki/Loot_table)
+```javascript
+type: {
+    lootlist: [
+        {
+            loot: "minecraft:lootpool"
+        }
+    ]
+    type: "FISHING"
+}
+```
+
+```javascript
+type: {
+    lootlist: [
+        {
+            loot: "minecraft:lootpool"
+        }
+        {
+            loot: "minecraft:lootpool2"
+        }
+    ]
+    type: "FISHING"
+}
+```
