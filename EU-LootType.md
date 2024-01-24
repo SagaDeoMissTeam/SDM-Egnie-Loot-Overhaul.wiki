@@ -114,3 +114,27 @@ type: {
     type: "FISHING"
 }
 ```
+
+## TABLE
+The global type. O applies to loot tables in priority. Which means that it will be executed before everything. It will also be useful if some mod adds its own logic for loot tables.
+```
+type: {
+    lootlist: [
+        {
+            loot: "minecraft:chests/desert_pyramid"
+        }
+    ]
+}
+```
+```
+type: {
+    lootlist: [
+        {
+            loot: "minecraft:chests/desert_pyramid"
+        }
+        {
+            loot: "minecraft:chests/jungle_pyramid"
+        }
+    ]
+}
+```
