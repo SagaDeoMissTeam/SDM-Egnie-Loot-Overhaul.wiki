@@ -125,6 +125,7 @@ type: {
             loot: "minecraft:chests/desert_pyramid"
         }
     ]
+    type: "TABLE"
 }
 ```
 ```
@@ -137,5 +138,6 @@ type: {
             loot: "minecraft:chests/jungle_pyramid"
         }
     ]
+    type: "TABLE"
 }
 ```
