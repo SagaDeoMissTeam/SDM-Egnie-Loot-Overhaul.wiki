@@ -494,7 +494,20 @@ The condition for the game day.
 | max       | A specific day                            |
 | side      | The party to which the condition applies. |
 
-## GameStage (Soon)
+## GameStage (Side only Player)
+The condition if the player has a stage
+```javascript
+{
+    side: "player"
+    type: "GameStage"
+    stage: "myStage"
+}
+```
+| Parameter | Description                               |
+|-----------|-------------------------------------------|
+| type      | Type of condition                         |
+| stage     | Game Stage                                |
+| side      | The party to which the condition applies. |
 
 ## Height (Side Player, Entity)
 The condition for the height of the creature
