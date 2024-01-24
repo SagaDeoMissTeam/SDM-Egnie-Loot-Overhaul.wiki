@@ -18,17 +18,17 @@ fileName: "myFileName"
 
 ## type
 Тип модификатора. По нему определяется к чему стоит применять модификатор. 
-[LootType](https://github.com/SagaDeoMissTeam/SDM-Egnie-Loot-Overhaul/wiki/LootType-RU)
+[LootType](https://github.com/SagaDeoMissTeam/SDM-Egnie-Loot-Overhaul/wiki/RU-LootType)
 ```javascript
 type: {}
 ```
 ## conditions
-Условия. Здесь хранятся все ваши условия и Благодаря им и происходит вся магия. Их есть огромное множество и вы сможете создать чуть ли не любую вариацию условий. [Conditions](https://github.com/SagaDeoMissTeam/SDM-Egnie-Loot-Overhaul/wiki/Conditions-RU)
+Условия. Здесь хранятся все ваши условия и Благодаря им и происходит вся магия. Их есть огромное множество и вы сможете создать чуть ли не любую вариацию условий. [Conditions](https://github.com/SagaDeoMissTeam/SDM-Egnie-Loot-Overhaul/wiki/RU-Conditions)
 ```javascript
 conditions: []
 ```
 ## lootResults
-Результат при соблюдении условий. Если останется пустым то результатом будет исходный объект. К примеру `minecraft:cow`, если вы не чего не добавите то лут из коровы не будет выпадать, до тех пор пока условие не будет выполнено. Если вы не хотите изменять исходную таблицу, то вы должны добавить свой результат. [Result](https://github.com/SagaDeoMissTeam/SDM-Egnie-Loot-Overhaul/wiki/Result-RU)
+Результат при соблюдении условий. Если останется пустым то результатом будет исходный объект. К примеру `minecraft:cow`, если вы не чего не добавите то лут из коровы не будет выпадать, до тех пор пока условие не будет выполнено. Если вы не хотите изменять исходную таблицу, то вы должны добавить свой результат. [Result](https://github.com/SagaDeoMissTeam/SDM-Egnie-Loot-Overhaul/wiki/RU-Result)
 ```
 lootResults: [ ]
 ```
