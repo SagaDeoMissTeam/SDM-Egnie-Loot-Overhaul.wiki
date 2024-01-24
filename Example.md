@@ -1,6 +1,6 @@
 Example
 
-## All conditions
+## All conditions & results
 ```javascript
 {
 	lootResults: [
