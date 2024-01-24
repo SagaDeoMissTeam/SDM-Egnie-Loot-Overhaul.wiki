@@ -67,7 +67,7 @@ type: {
 type: {
     lootTables: [
         {
-            table: "minecraft:chest/dungeon"
+            table: "minecraft:chests/desert_pyramid"
         }
     ]
     type: "CHEST"
@@ -78,10 +78,10 @@ type: {
 type: {
     lootTables: [
         {
-            table: "minecraft:chest/dungeon"
+            table: "minecraft:chests/dungeon"
         }
         {
-            table: "minecraft:chest/dungeon2"
+            table: "minecraft:chests/desert_pyramid"
         }
     ]
     type: "CHEST"
