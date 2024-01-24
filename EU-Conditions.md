@@ -227,7 +227,7 @@ A condition for implementation on KubeJS or CraftTweaker.
 ```javascript
 {
     side: "none"
-    id: 0
+    id: "0"
     type: "Custom"
 }
 ```
