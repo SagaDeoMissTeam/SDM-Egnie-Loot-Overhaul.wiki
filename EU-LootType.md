@@ -117,7 +117,7 @@ type: {
 
 ## TABLE
 The global type. O applies to loot tables in priority. Which means that it will be executed before everything. It will also be useful if some mod adds its own logic for loot tables.
-```
+```javascript
 type: {
     lootlist: [
         {
@@ -127,7 +127,7 @@ type: {
     type: "TABLE"
 }
 ```
-```
+```javascript
 type: {
     lootlist: [
         {
