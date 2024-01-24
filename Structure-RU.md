@@ -38,6 +38,7 @@ lootResults: [ ]
 ```
 
 {
+    fileName : "block_1"
     id: "block_1"
 	type: {
 		blocks: [
