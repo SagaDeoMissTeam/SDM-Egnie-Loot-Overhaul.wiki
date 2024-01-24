@@ -495,7 +495,16 @@ conditions: [ ]
 | max      | Конкретный день                        |
 | side     | Сторона к которой применяется условие. |
 
-## GameStage (Soon)
+## GameStage (Side only Player)
+Условие если у игрока будет этап
+
+```javascript
+{
+    side: "player"
+    type: "GameStage"
+    stage: "myStage"
+}
+```
 
 ## Height (Side Player, Entity)
 Условие на высоту существа
