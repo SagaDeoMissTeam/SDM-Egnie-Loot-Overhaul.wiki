@@ -111,6 +111,8 @@ conditions: [ ]
 | side     | Сторона к которой применяется условие. |
 | biome    | **ID** биома                           |
 
+## BiomeHumidity
+
 ## BiomeTemperature (Side Player, Entity)
 Условие температуры биома.
 
@@ -236,6 +238,8 @@ conditions: [ ]
 | id       | Идентификатор условия                  |
 | side     | Сторона к которой применяется условие. |
 
+## DamageSource (Soon)
+
 ## Difficult (Side only Player)
 Условие сложности в мире.
 * 0 - Мирная
@@ -263,5 +267,267 @@ conditions: [ ]
 ```javascript
 {
     dimension: "minecraft:the_end"
+    side: "player"
+    type: "Dimension"
 }
 ```
+
+| Параметр  | Описание                               |
+|-----------|----------------------------------------|
+| type      | Тип условия                            |
+| difficult | ID измерения                           |
+| side      | Сторона к которой применяется условие. |
+
+## EntityComboKill (Soon)
+
+## EntityGotDamage(Soon)
+
+## EntityHasEffect (Side Player, Entity)
+Условие на, то есть ли у существа эффект.
+```javascript
+{
+    side: "entity"
+    effects: [{
+        effectID: "minecraft:absorption"
+    }]
+    type: "EntityHasEffect"
+}
+```
+```javascript
+{
+    side: "entity"
+    effects: [
+        {
+            effectID: "minecraft:absorption"
+        }
+        {
+            effectID: "minecraft:gloving"
+        }
+    ]
+    type: "EntityHasEffect"
+}
+```
+
+| Параметр | Описание                               |
+|----------|----------------------------------------|
+| type     | Тип условия                            |
+| effects  | Список эффектов                        |
+| side     | Сторона к которой применяется условие. |
+
+## EntityInFire (Side Player, Entity)
+Условие горит ли существо.
+
+```javascript
+{
+    side: "player"
+    type: "EntityInFire"
+}
+```
+| Параметр | Описание                               |
+|----------|----------------------------------------|
+| type     | Тип условия                            |
+| side     | Сторона к которой применяется условие. |
+
+## EntityInStructure (Side Player, Entity)
+Условие на то находиться ли существо в структуре
+```javascript
+{
+    side: "player"
+    type: "EntityInStructure"
+    structure: "minecraft:village"
+}
+```
+| Параметр  | Описание                               |
+|-----------|----------------------------------------|
+| type      | Тип условия                            |
+| side      | Сторона к которой применяется условие. |
+| structure | ID структуры                           |
+
+## EntityIsKillingPlayer (Side Entity)
+Условие на то убивало ли существо игрока
+```javascript
+{
+    side: "entity"
+    type: "EntityIsKillingPlayer"
+}
+```
+| Параметр | Описание                               |
+|----------|----------------------------------------|
+| type     | Тип условия                            |
+| side     | Сторона к которой применяется условие. |
+
+## EntityIsUnderwater (Side Player, Entity)
+Условие на то находится ли существо под водой.
+```javascript
+{
+    side: "entity"
+    type: "EntityIsUnderwater"
+}
+```
+
+| Параметр | Описание                               |
+|----------|----------------------------------------|
+| type     | Тип условия                            |
+| side     | Сторона к которой применяется условие. |
+
+## EntityOnAir (Side Player, Entity)
+Условие на то если существо в воздухе
+```javascript
+{
+    side: "entity"
+    type: "EntityOnAir"
+}
+```
+| Параметр | Описание                               |
+|----------|----------------------------------------|
+| type     | Тип условия                            |
+| side     | Сторона к которой применяется условие. |
+
+## EntityOnBlock (Side Player, Entity)
+Условие если существо на блоке
+
+```javascript
+{
+    side: "player"
+    type: "EntityOnBlock"
+}
+```
+| Параметр | Описание                               |
+|----------|----------------------------------------|
+| type     | Тип условия                            |
+| side     | Сторона к которой применяется условие. |
+
+## EntityRide (Side Player, Entity)
+Условие на статус езды.
+
+```javascript
+{
+    side: "entity"
+    type: "EntityRide"
+}
+```
+
+| Параметр | Описание                               |
+|----------|----------------------------------------|
+| type     | Тип условия                            |
+| side     | Сторона к которой применяется условие. |
+
+## EntitySeeSky (Side Player, Entity)
+Условие на то видит ли существо небо.
+
+```javascript
+{
+    side: "player"
+    type: "EntitySeeSky"
+}
+```
+
+| Параметр | Описание                               |
+|----------|----------------------------------------|
+| type     | Тип условия                            |
+| side     | Сторона к которой применяется условие. |
+
+## EntitySpawnFromSpawner (Soon)
+
+## EntityTimeInStructure (Side Player, Entity)
+Условие на время нахождение в структуре. Время обнуляется каждый игровой день. (Время в тиках)
+```javascript
+{
+    side: "player"
+    min: 10
+    max: 20
+    type: "EntityTimeInStructure"
+    structure: "minecraft:village"
+}
+```
+
+| Параметр  | Описание                               |
+|-----------|----------------------------------------|
+| type      | Тип условия                            |
+| side      | Сторона к которой применяется условие. |
+| min       | Минимальное количество времени         |
+| max       | Максимальное количество времени        |
+| structure | ID структуры                           |
+
+```javascript
+{
+    side: "player"
+    max: 20
+    type: "EntityTimeInStructure"
+    structure: "minecraft:village"
+}
+```
+
+| Параметр  | Описание                               |
+|-----------|----------------------------------------|
+| type      | Тип условия                            |
+| side      | Сторона к которой применяется условие. |
+| max       | Необходимое время в структуре          |
+| structure | ID структуры                           |
+
+## GameDay (Side only Player)
+Условие на игровой день.
+```javascript
+{
+    side: "player"
+    type: "GameDay"
+    min: 10L
+    max: 10
+}
+```
+| Параметр | Описание                               |
+|----------|----------------------------------------|
+| type     | Тип условия                            |
+| min      | Минимальное количество.                |
+| max      | Максимальное количество                |
+| side     | Сторона к которой применяется условие. |
+
+```javascript
+{
+    side: "player"
+    type: "GameDay"
+    max: 10
+}
+```
+| Параметр | Описание                               |
+|----------|----------------------------------------|
+| type     | Тип условия                            |
+| max      | Конкретный день                        |
+| side     | Сторона к которой применяется условие. |
+
+## GameStage (Soon)
+
+## Height (Side Player, Entity)
+Условие на высоту существа
+
+```javascript
+{
+    side: "player"
+    type: "Height"
+    min: 10
+    max: 10
+}
+```
+
+| Параметр | Описание                               |
+|----------|----------------------------------------|
+| type     | Тип условия                            |
+| min      | Минимальная высота.                    |
+| max      | Максимальная высота                    |
+| side     | Сторона к которой применяется условие. |
+
+
+```javascript
+{
+    side: "player"
+    type: "Height"
+    max: 10
+}
+```
+| Параметр | Описание                               |
+|----------|----------------------------------------|
+| type     | Тип условия                            |
+| max      | Конкретная высота                      |
+| side     | Сторона к которой применяется условие. |
+
+## ItemInHand (Side Player, Entity)
