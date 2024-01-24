@@ -32,3 +32,33 @@ conditions: []
 ```
 lootResults: [ ]
 ```
+
+## Example
+
+```
+
+{
+    id: "block_1"
+	type: {
+		blocks: [
+			{
+				block: "minecraft:dirt"
+			}
+		]
+		type: "BLOCK"
+	}
+	lootResults: [
+		{
+			type: "Command"
+			command: "/time set day"
+		}
+	]
+	conditions: [
+		{
+			side: "entity"
+			biome: "minecraft:desert"
+			type: "Biome"
+		}
+	]
+}
+```
