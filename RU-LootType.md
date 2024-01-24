@@ -115,3 +115,27 @@ type: {
     type: "FISHING"
 }
 ```
+
+## TABLE
+Глобальный тип. О применяется к таблицам лута в приоритете. Что означает что он будет выполняться раньше все. Так же будет полезен если какой-то мод добавляет свою логику для таблиц лута.
+```
+type: {
+    lootlist: [
+        {
+            loot: "minecraft:chests/desert_pyramid"
+        }
+    ]
+}
+```
+```
+type: {
+    lootlist: [
+        {
+            loot: "minecraft:chests/desert_pyramid"
+        }
+        {
+            loot: "minecraft:chests/jungle_pyramid"
+        }
+    ]
+}
+```
