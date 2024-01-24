@@ -228,7 +228,7 @@ conditions: [ ]
 ```javascript
 {
     side: "none"
-    id: 0
+    id: "0"
     type: "Custom"
 }
 ```
