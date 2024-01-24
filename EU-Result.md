@@ -89,31 +89,3 @@ The result is an effect. It will give out an effect when giving out a reward
 ## Quest (Soon)
 
 ## RandomItems (Soon)
-
-```
-
-{
-    id: "block_1"
-	type: {
-		blocks: [
-			{
-				block: "minecraft:dirt"
-			}
-		]
-		type: "BLOCK"
-	}
-	lootResults: [
-		{
-			type: "Command"
-			command: "/time set day"
-		}
-	]
-	conditions: [
-		{
-			side: "entity"
-			biome: "minecraft:desert"
-			type: "Biome"
-		}
-	]
-}
-```
