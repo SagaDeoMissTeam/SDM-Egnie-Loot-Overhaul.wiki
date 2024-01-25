@@ -9,6 +9,7 @@ After creating the files and entering the world, you have `config/SDMEngine/Loot
 * entity
 * chest
 * fishing
+* table
 
 and they will contain duplicates of your created files. You will need to delete the original files and continue to create new conditions in folders with a specific type.
 The file extension must be **`snbt`** [Creating conditions](https://github.com/SagaDeoMissTeam/SDM-Egnie-Loot-Overhaul/wiki/EU-Structure)
